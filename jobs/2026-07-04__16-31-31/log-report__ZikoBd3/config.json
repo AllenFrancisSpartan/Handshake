@@ -1,0 +1,11 @@
+{
+    "task": {
+        "path": "log-report"
+    },
+    "trial_name": "log-report__ZikoBd3",
+    "trials_dir": "jobs/2026-07-04__16-31-31",
+    "agent": {
+        "name": "nop"
+    },
+    "job_id": "d15743e6-18a4-46f3-a618-002d8068f6f5"
+}

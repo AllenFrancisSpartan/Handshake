@@ -1,0 +1,68 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 5,
+            "passed": 4,
+            "failed": 1,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1783163018.7390866,
+            "stop": 1783163018.7637854
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_is_access_log_available",
+                "status": "passed",
+                "duration": 0.0004056669999670248,
+                "start": 1783163018.7563486,
+                "stop": 1783163018.7569127,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_report_path_json_schema_and_types",
+                "status": "passed",
+                "duration": 0.00029599999993479287,
+                "start": 1783163018.757008,
+                "stop": 1783163018.7573905,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_total_requests_value",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0004297510000128568,
+                "start": 1783163018.7574632,
+                "stop": 1783163018.762429,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_total_requests_value():\n        \"\"\"Verifies success criterion 3: total_requests equals the number of non-empty log lines.\"\"\"\n>       assert read_report()[\"total_requests\"] == len(log_lines())\nE       assert 12 == 6\nE        +  where 6 = len(['192.168.0.1 - - [16/Jun/2026:10:00:01 +0000] \"GET /index.html HTTP/1.1\" 200 1024', '192.168.0.2 - - [16/Jun/2026:10:...] \"GET /index.html HTTP/1.1\" 200 1024', '10.0.0.5 - - [16/Jun/2026:10:00:06 +0000] \"GET /about.html HTTP/1.1\" 200 512'])\nE        +    where ['192.168.0.1 - - [16/Jun/2026:10:00:01 +0000] \"GET /index.html HTTP/1.1\" 200 1024', '192.168.0.2 - - [16/Jun/2026:10:...] \"GET /index.html HTTP/1.1\" 200 1024', '10.0.0.5 - - [16/Jun/2026:10:00:06 +0000] \"GET /about.html HTTP/1.1\" 200 512'] = log_lines()\n\n/tests/test_outputs.py:58: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            },
+            {
+                "name": "test_outputs.py::test_unique_ips_value",
+                "status": "passed",
+                "duration": 0.0004168320000133008,
+                "start": 1783163018.7625291,
+                "stop": 1783163018.763065,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_top_path_value",
+                "status": "passed",
+                "duration": 0.00036020999999664127,
+                "start": 1783163018.7631614,
+                "stop": 1783163018.7636137,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            }
+        ]
+    }
+}

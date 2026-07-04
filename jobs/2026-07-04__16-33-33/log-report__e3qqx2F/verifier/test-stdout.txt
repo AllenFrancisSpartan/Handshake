@@ -1,0 +1,27 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.14, pytest-8.4.1, pluggy-1.6.0
+rootdir: /tests
+plugins: json-ctrf-0.3.5
+collected 5 items
+
+../tests/test_outputs.py ..F..                                           [100%]
+
+=================================== FAILURES ===================================
+__________________________ test_total_requests_value ___________________________
+
+    def test_total_requests_value():
+        """Verifies success criterion 3: total_requests equals the number of non-empty log lines."""
+>       assert read_report()["total_requests"] == len(log_lines())
+E       assert 12 == 6
+E        +  where 6 = len(['192.168.0.1 - - [16/Jun/2026:10:00:01 +0000] "GET /index.html HTTP/1.1" 200 1024', '192.168.0.2 - - [16/Jun/2026:10:...] "GET /index.html HTTP/1.1" 200 1024', '10.0.0.5 - - [16/Jun/2026:10:00:06 +0000] "GET /about.html HTTP/1.1" 200 512'])
+E        +    where ['192.168.0.1 - - [16/Jun/2026:10:00:01 +0000] "GET /index.html HTTP/1.1" 200 1024', '192.168.0.2 - - [16/Jun/2026:10:...] "GET /index.html HTTP/1.1" 200 1024', '10.0.0.5 - - [16/Jun/2026:10:00:06 +0000] "GET /about.html HTTP/1.1" 200 512'] = log_lines()
+
+/tests/test_outputs.py:58: AssertionError
+==================================== PASSES ====================================
+=========================== short test summary info ============================
+PASSED ../tests/test_outputs.py::test_is_access_log_available
+PASSED ../tests/test_outputs.py::test_report_path_json_schema_and_types
+PASSED ../tests/test_outputs.py::test_unique_ips_value
+PASSED ../tests/test_outputs.py::test_top_path_value
+FAILED ../tests/test_outputs.py::test_total_requests_value - assert 12 == 6
+========================= 1 failed, 4 passed in 0.03s ==========================
